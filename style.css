@@ -1,0 +1,85 @@
+div img{
+    width: 180px;
+    height: 280px;
+    border-radius: 25px;
+}
+.rasm1{
+  margin-left: 500px;
+  margin-top: 250px;
+  position: absolute;
+  animation: bir 1s linear;
+}
+.rasm2{
+    margin-left: 680px;
+    margin-top: 250px;
+    position: absolute;
+    animation: ikki 1s linear;
+}
+.rasm3{
+margin-left: 860px;
+margin-top: 250px;
+position: absolute;
+animation: uch 1s linear;
+}
+.rasm4{
+margin-left: 1040px;
+margin-top: 250px;
+position: absolute;
+animation: tort 1s linear;
+}
+@keyframes bir{
+0%{
+margin-left: 0px;
+margin-top: 0px;
+}
+50%{
+margin-left: 500px;
+margin-top: 0px;
+}
+100%{
+margin-top: 250px;
+margin-left: 500px;
+}
+}
+@keyframes ikki{
+  0%{
+margin-left: 0px;
+margin-top: 600px;
+}
+50%{
+margin-left: 680px;
+margin-top: 600px;
+}
+100%{
+margin-top: 250px;
+margin-left: 680px;
+}  
+}
+@keyframes uch{
+0%{
+margin-left: 1700px;
+margin-top: 0px;
+}
+50%{
+margin-left: 860px;
+margin-top: 0px;
+}
+100%{
+margin-top: 250px;
+margin-left: 860px;
+}
+}
+@keyframes tort{
+0%{
+margin-left: 1700px;
+margin-top: 600px;
+}
+50%{
+margin-left: 1040px;
+margin-top: 600px;
+}
+100%{
+margin-top: 250px;
+margin-left: 1040px;
+}
+}
